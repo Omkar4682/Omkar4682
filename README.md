@@ -132,7 +132,7 @@ A Linuex Based Thred Detection System Which Analyse  the Thred and Suspisues Log
 - Detect The Event and Save these in database
 - From the Event it gives Suggetions Of Suspisues Thread
 
-<a href="[https://github.com/Omkar4682/Sentinal](https://github.com/Omkar4682/sentinel)">Explore repository →</a>
+<a href="https://github.com/Omkar4682/sentinel">Explore repository →</a>
 
 </td>
 
