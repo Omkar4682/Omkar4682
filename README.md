@@ -154,6 +154,23 @@ My personal website showcasing my development skills, projects, professional int
 <a href="https://omkarportfolio.onrender.com">Visit live portfolio →</a>
 
 </td>
+<td width="50%" valign="top">
+
+<h3>🌐 Personal Developer Portfolio</h3>
+
+<img src="https://img.shields.io/badge/Portfolio-Live-00C9A7?style=flat-square&logo=googlechrome&logoColor=white"/>
+
+My personal website showcasing my development skills, projects, professional interests, and contact information.
+
+**Explore**
+- Technical skills
+- Featured projects
+- About me
+- Resume and contact section
+
+<a href="https://omkarportfolio.onrender.com">Visit live portfolio →</a>
+
+</td>
 </tr>
 </table>
 
