@@ -120,7 +120,7 @@ A Java-based application for organizing essential medical store operations.
 
 <h3>Sentinal</h3>
 
-<img src="https://img.shields.io/badge/Python-Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-092E20?style=flat-square&logo=django&logoColor=white"/>
 <img src="https://img.shields.io/badge/Database-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 
 A Linuex Based Thred Detection System Which Analyse  the Thred and Suspisues Login Details and give the Suggetions
@@ -133,12 +133,11 @@ A Linuex Based Thred Detection System Which Analyse  the Thred and Suspisues Log
 - From the Event it gives Suggetions Of Suspisues Thread
 
 <a href="https://github.com/Omkar4682/sentinel">Explore repository →</a>
-
 </td>
-
 </tr>
 <tr>
 <td width="50%" valign="top">
+
 
 <h3>💳 ATM Management System</h3>
 
